@@ -41,6 +41,7 @@ Do not send the same text everywhere. If a part does not suit a platform, leave 
 
 - Keep the author's words, opinions and level of formality. If you have other posts by them, read three first.
 - Use only facts from the source. Never add a statistic, a quote or a result.
+- Write full, plain sentences. Do not write slogan fragments such as "One idea. Every channel." or "No X. No Y.", unless the user wrote them.
 - Change the opening for each platform, not only the length.
 - Count the characters.
 

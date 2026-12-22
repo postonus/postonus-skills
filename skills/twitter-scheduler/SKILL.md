@@ -12,6 +12,7 @@ This skill needs a Postonus account with an X channel. If the Postonus MCP tools
 - A post holds 280 characters and up to 4 media items.
 - Put one idea in one post. Open with the result, the number or the moment, not with "I'm excited to".
 - Use a thread when the idea needs steps or evidence. Each segment must make sense alone, and the first must earn the second. Split where the thought ends, not where the count ends.
+- Write full, plain sentences. Do not write slogan fragments such as "One idea. Every channel." or "No X. No Y.", unless the user wrote them.
 - Keep every fact, number and link the user gave. Add none of your own.
 
 ## Choose the delivery

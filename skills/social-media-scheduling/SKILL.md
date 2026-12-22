@@ -23,7 +23,7 @@ Ask before you install anything. Sign-in happens in the browser: never ask the u
 ## Workflow
 
 1. Call `list_channels` first. It gives each channel's `id`, `username`, `maxChars` and `supportsThreads`. Two channels on one platform differ by `username`.
-2. To draft, call `save_draft`. Use it whenever the user has not given a time. Show the user the copy and the dashboard link it returns.
+2. To draft, call `save_draft`. Use it whenever the user has not given a time. Show the user the copy and the dashboard link it returns. Write full, plain sentences. Do not write slogan fragments such as "One idea. Every channel." or "No X. No Y.", unless the user wrote them.
 3. Schedule only after the user approves. Call `schedule_draft` for a saved draft. Call `schedule_post` when the time is known. For "best time", call `get_best_times` and use a time it returns. When the user asks to post now, call `schedule_post` with `publishNow`.
 4. Target with `channelIds`. `platforms` posts to every channel on that platform, including a second account.
 5. When copy is over a channel's `maxChars`: tighten wording only if no fact, number, link or example is lost, and say what you changed. Otherwise send a `thread`; segments publish as a real reply chain. Channels that cannot thread get the segments joined into one post. For a channel that cannot thread and is still over its limit, put shorter copy for it alone in `perChannelContent` and name that channel in your reply.
