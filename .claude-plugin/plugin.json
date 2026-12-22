@@ -1,0 +1,9 @@
+{
+  "name": "postonus",
+  "version": "1.0.0",
+  "description": "Draft, schedule and manage social posts on 16 platforms from a conversation.",
+  "author": { "name": "Postonus", "email": "support@postonus.com", "url": "https://postonus.com" },
+  "homepage": "https://postonus.com",
+  "privacyPolicyUrl": "https://postonus.com/en/legal/privacy-policy",
+  "keywords": ["social-media", "scheduler", "twitter", "linkedin", "content"]
+}

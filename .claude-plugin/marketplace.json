@@ -1,0 +1,12 @@
+{
+  "name": "postonus",
+  "description": "Social media scheduling skills and the Postonus MCP server.",
+  "owner": { "name": "Postonus", "email": "support@postonus.com" },
+  "plugins": [
+    {
+      "name": "postonus",
+      "source": "./",
+      "description": "Draft, schedule and manage social posts on 16 platforms from a conversation."
+    }
+  ]
+}

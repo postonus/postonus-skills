@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "postonus": { "type": "http", "url": "https://app.postonus.com/api/mcp" }
+  }
+}

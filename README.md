@@ -1,0 +1,49 @@
+# Postonus agent skills
+
+Write, schedule and publish social posts from Claude Code, Cursor, Codex and other AI assistants. Posts go to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest, Reddit and more: 16 platforms from one calendar.
+
+Your assistant saves a draft first. Nothing is scheduled until you approve it.
+
+## Install
+
+```bash
+npx skills add udayvunnam/postonus-skills
+```
+
+In Claude Code, the plugin installs the skills and the Postonus MCP server together:
+
+```
+/plugin marketplace add udayvunnam/postonus-skills
+/plugin install postonus@postonus
+```
+
+Then run `/mcp` and sign in to Postonus in your browser.
+
+## Skills
+
+| Skill                                                                | Use it to                                                                           | Account    |
+| -------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |
+| [`social-media-scheduling`](skills/social-media-scheduling/SKILL.md) | Draft, schedule, reschedule and publish posts on every connected channel            | Needed     |
+| [`twitter-scheduler`](skills/twitter-scheduler/SKILL.md)             | Schedule X posts, threads and Articles, including a path that uses no X API credits | Needed     |
+| [`content-repurposing`](skills/content-repurposing/SKILL.md)         | Turn one article, transcript or idea into posts that fit each platform              | Not needed |
+
+## Try it
+
+- "Draft a LinkedIn post about our launch and save it."
+- "Turn this blog post into an X thread and two LinkedIn posts."
+- "Schedule that draft for the best time tomorrow."
+- "What's in my queue this week?"
+
+## Account
+
+Scheduling needs a [Postonus](https://postonus.com/en?utm_source=github&utm_medium=agent-skill) account. The trial is 14 days with no card and has every feature except posting through the X API; during the trial, X posts go out through your browser with one tap. [Plans and prices](https://postonus.com/en/pricing).
+
+You sign in through your browser. The skills never ask for a password or an API key in the chat.
+
+## Other ways to connect
+
+- [Connect Claude, ChatGPT, Cursor and other assistants](https://postonus.com/docs/mcp/connect)
+- Terminal: `npm install -g @postonus/cli`
+- [HTTP API](https://postonus.com/en/api)
+
+Help: [support@postonus.com](mailto:support@postonus.com)
