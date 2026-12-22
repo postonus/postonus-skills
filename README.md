@@ -7,13 +7,13 @@ Your assistant saves a draft first. Nothing is scheduled until you approve it.
 ## Install
 
 ```bash
-npx skills add udayvunnam/postonus-skills
+npx skills add postonus/postonus-skills
 ```
 
 In Claude Code, the plugin installs the skills and the Postonus MCP server together:
 
 ```
-/plugin marketplace add udayvunnam/postonus-skills
+/plugin marketplace add postonus/postonus-skills
 /plugin install postonus@postonus
 ```
 
