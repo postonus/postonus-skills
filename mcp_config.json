@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "postonus": {
+      "serverUrl": "https://app.postonus.com/api/mcp"
+    }
+  }
+}

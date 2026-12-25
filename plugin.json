@@ -1,0 +1,12 @@
+{
+  "name": "postonus",
+  "displayName": "Postonus",
+  "version": "1.0.0",
+  "description": "Draft, schedule and manage social posts on 16 platforms. Your assistant sees your channels and queue, and posts go out at the best time for each one.",
+  "author": { "name": "Postonus", "url": "https://postonus.com" },
+  "homepage": "https://postonus.com/docs/mcp/connect",
+  "repository": "https://github.com/postonus/postonus-skills",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["social-media", "scheduler", "twitter", "linkedin", "content"]
+}

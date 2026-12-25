@@ -1,0 +1,8 @@
+{
+  "name": "postonus",
+  "version": "1.0.0",
+  "description": "Draft, schedule and manage social posts on 16 platforms from a conversation.",
+  "mcpServers": {
+    "postonus": { "type": "http", "url": "https://app.postonus.com/api/mcp" }
+  }
+}

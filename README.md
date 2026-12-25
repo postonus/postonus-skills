@@ -19,6 +19,18 @@ In Claude Code, the plugin installs the skills and the Postonus MCP server toget
 
 Then run `/mcp` and sign in to Postonus in your browser.
 
+In Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/postonus/postonus-skills
+```
+
+In Antigravity CLI:
+
+```bash
+agy plugin install https://github.com/postonus/postonus-skills
+```
+
 ## Skills
 
 | Skill                                                                | Use it to                                                                           | Account    |
