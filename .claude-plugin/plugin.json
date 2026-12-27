@@ -1,7 +1,7 @@
 {
   "name": "postonus",
   "version": "1.0.0",
-  "description": "Draft, schedule and manage social posts on 16 platforms from a conversation.",
+  "description": "Draft, schedule and manage social posts from a conversation. Free plan included.",
   "author": { "name": "Postonus", "email": "support@postonus.com", "url": "https://postonus.com" },
   "homepage": "https://postonus.com",
   "license": "MIT",

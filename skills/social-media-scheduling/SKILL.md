@@ -1,6 +1,6 @@
 ---
 name: social-media-scheduling
-description: Draft, schedule and publish social media posts from one conversation with Postonus, a social media scheduler for X (Twitter), LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest, Reddit and more, 16 platforms in all. Use when the user wants to write, plan, schedule, cross-post, thread, reschedule or publish a social post, attach an image or video to one, find the best time to post, or see what is in their content calendar or queue. Triggers on social media scheduler, schedule a post, post to LinkedIn, post to Instagram, cross-post, content calendar, social media automation, best time to post, Postonus.
+description: Draft, schedule and publish social media posts from one conversation with Postonus, a social media scheduler for LinkedIn, X (Twitter), YouTube, Bluesky, Reddit, Telegram, Discord and Google Business Profile. Use when the user wants to write, plan, schedule, cross-post, thread, reschedule or publish a social post, attach an image or video to one, find the best time to post, or see what is in their content calendar or queue. Triggers on social media scheduler, schedule a post, post to LinkedIn, post to Instagram, cross-post, content calendar, social media automation, best time to post, Postonus.
 ---
 
 # Social media scheduling
@@ -28,7 +28,7 @@ Ask before you install anything. Sign-in happens in the browser: never ask the u
 4. Target with `channelIds`. `platforms` posts to every channel on that platform, including a second account.
 5. When copy is over a channel's `maxChars`: tighten wording only if no fact, number, link or example is lost, and say what you changed. Otherwise send a `thread`; segments publish as a real reply chain. Channels that cannot thread get the segments joined into one post. For a channel that cannot thread and is still over its limit, put shorter copy for it alone in `perChannelContent` and name that channel in your reply.
 6. For images or video, use `import_media` for a public URL, or `create_media_upload` then `complete_media_upload` for a local file. Attach the result with `edit_post`.
-7. To change or cancel a post, use `edit_post` or `delete_post`. To retry a failed post, use `retry_schedule`. Check the queue with `list_queue`.
+7. To change or cancel a post, use `edit_post` or `delete_post`. Check the queue with `list_queue`; filter it by `platforms`, `search`, or a send-time window (`scheduledFrom`, `scheduledTo`). Read one post with `get_post`. For a failed channel, tell the user its `failureReason`, then use `retry_schedule` once the cause is fixed.
 
 ## Generate an image or video, then post it
 
