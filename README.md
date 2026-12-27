@@ -1,6 +1,6 @@
 # Postonus agent skills
 
-Write, schedule and publish social posts from Claude Code, Cursor, Codex and other AI assistants. Posts go to LinkedIn, X, YouTube, Bluesky, Reddit, Telegram, Discord and Google Business Profile from one calendar. Instagram, Facebook, Threads, TikTok and Pinterest are opening soon.
+Write, schedule and publish social posts from Claude Code, Cursor, Codex and other AI assistants. Posts go to LinkedIn, X, YouTube, Bluesky, Reddit, Telegram, Discord and Google Business Profile from one calendar. Instagram, Facebook, Threads, TikTok and Pinterest are tap to post: you schedule, Postonus reminds you, and you post with your text and media ready.
 
 Your assistant saves a draft first. Nothing is scheduled until you approve it.
 
