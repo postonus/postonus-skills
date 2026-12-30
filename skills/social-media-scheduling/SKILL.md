@@ -1,6 +1,6 @@
 ---
 name: social-media-scheduling
-description: Draft, schedule and publish social media posts from one conversation with Postonus, a social media scheduler for LinkedIn, X (Twitter), YouTube, Bluesky, Reddit, Telegram, Discord and Google Business Profile. Use when the user wants to write, plan, schedule, cross-post, thread, reschedule or publish a social post, attach an image or video to one, find the best time to post, or see what is in their content calendar or queue. Triggers on social media scheduler, schedule a post, post to LinkedIn, post to Instagram, cross-post, content calendar, social media automation, best time to post, Postonus.
+description: Draft, schedule and publish social media posts from one conversation with Postonus, a social media scheduler for LinkedIn, X (Twitter), YouTube, Bluesky, Reddit, Telegram, Discord, Tumblr and Google Business Profile. Use when the user wants to write, plan, schedule, cross-post, thread, reschedule or publish a social post, attach an image or video to one, find the best time to post, or see what is in their content calendar or queue. Triggers on social media scheduler, schedule a post, post to LinkedIn, post to Instagram, cross-post, content calendar, social media automation, best time to post, Postonus.
 ---
 
 # Social media scheduling

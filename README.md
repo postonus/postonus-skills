@@ -1,8 +1,8 @@
 # Postonus agent skills
 
-Write, schedule and publish social posts from Claude Code, Cursor, Codex and other AI assistants. Posts go to LinkedIn, X, YouTube, Bluesky, Reddit, Telegram, Discord and Google Business Profile from one calendar. Instagram, Facebook, Threads, TikTok and Pinterest are tap to post: you schedule, Postonus reminds you, and you post with your text and media ready.
+Write, schedule and publish social posts from Claude, ChatGPT, Muse, Cursor, Codex and other AI assistants. Posts go to LinkedIn, X, YouTube, Bluesky, Reddit, Telegram, Discord, Tumblr and Google Business Profile from one calendar. Instagram, Facebook, Threads, TikTok and Pinterest are tap to post: you schedule, Postonus reminds you, and you post with your text and media ready.
 
-Your assistant saves a draft first. Nothing is scheduled until you approve it.
+The skills tell your assistant to save a draft first and schedule it after you agree. To enforce that, turn on review in **Settings → Approvals**: every post from an assistant then waits in Postonus until a person approves it, and the assistant cannot approve posts.
 
 ## Install
 
@@ -31,6 +31,14 @@ In Antigravity CLI:
 agy plugin install https://github.com/postonus/postonus-skills
 ```
 
+In Muse, send this message:
+
+```
+Connect Postonus. Its MCP server is https://app.postonus.com/api/mcp with OAuth sign-in. Then list my channels.
+```
+
+More prompts for Muse are on [the Muse page](https://postonus.com/en/works-with/muse).
+
 ## Skills
 
 | Skill                                                                | Use it to                                                                           | Account    |
@@ -48,7 +56,7 @@ agy plugin install https://github.com/postonus/postonus-skills
 
 ## Account
 
-Scheduling needs a [Postonus](https://postonus.com/en?utm_source=github&utm_medium=agent-skill) account. The trial is 14 days with no card and has every feature except posting through the X API; during the trial, X posts go out through your browser with one tap. [Plans and prices](https://postonus.com/en/pricing).
+Scheduling needs a [Postonus](https://postonus.com/en?utm_source=github&utm_medium=agent-skill) account. The trial is 14 days with no card and has every feature except posting through the X API; during the trial, X posts go out through your browser with one tap. After the trial you keep the Free plan: 15 posts a month on 3 channels, with the MCP server, CLI and API, and no time limit. [Plans and prices](https://postonus.com/en/pricing).
 
 You sign in through your browser. The skills never ask for a password or an API key in the chat.
 
@@ -56,6 +64,7 @@ You sign in through your browser. The skills never ask for a password or an API 
 
 - [Connect Claude, ChatGPT, Cursor and other assistants](https://postonus.com/docs/mcp/connect)
 - Terminal: `npm install -g @postonus/cli`
+- [MCP Registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=com.postonus/postonus)
 - [HTTP API](https://postonus.com/en/api)
 
 Help: [support@postonus.com](mailto:support@postonus.com)
